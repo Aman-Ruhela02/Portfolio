@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman Kumar - Portfolio</title>
+    <meta name="description" content="Portfolio of Aman Kumar, B.Tech Computer Science student and Full-Stack Web Developer.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Abstract Background Elements -->
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2"></div>
+    <div class="bg-shape bg-shape-3"></div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">Aman<span>.</span></a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+                    <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="home section" id="home">
+            <div class="home__container container grid">
+                <div class="home__data hidden-element">
+                    <span class="home__subtitle">Hello, I'm</span>
+                    <h1 class="home__title">Aman <br> Kumar</h1>
+                    <h3 class="home__education">B.Tech Computer Science Student</h3>
+                    <p class="home__description">
+                        Passionate about building clean, intuitive web applications. Fast learner with a growth mindset, looking to contribute to impactful tech projects.
+                    </p>
+                    <div class="home__buttons">
+                        <a href="#contact" class="button">Contact Me</a>
+                        <a href="#projects" class="button button--ghost">View Projects</a>
+                    </div>
+                    <div class="home__social hidden-element">
+                        <a href="mailto:amank004433@gmail.com" class="home__social-link" target="_blank"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="#" class="home__social-link" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/aman-kumar-0a8122282" class="home__social-link" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="home__image hidden-element" style="transition-delay: 200ms;">
+                    <div class="home__blob">
+                        <i class="fa-solid fa-code home__blob-icon"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Education Section -->
+        <section class="about section" id="about">
+            <h2 class="section__title hidden-element">About Me</h2>
+            <span class="section__subtitle hidden-element">My introduction</span>
+
+            <div class="about__container container grid">
+                <div class="about__data hidden-element">
+                    <p class="about__description">
+                        Motivated and detail-oriented B.Tech Computer Science student passionate about web development. Seeking to contribute to impactful tech projects while improving full-stack development skills and collaborating with dynamic teams.
+                    </p>
+
+                    <div class="about__info">
+                        <div class="about__info-box">
+                            <i class="fa-solid fa-graduation-cap about__icon"></i>
+                            <h3 class="about__info-title">Education</h3>
+                            <span class="about__info-subtitle">Vidya College of Engineering, Meerut</span>
+                            <span class="about__info-date">June 2022 – July 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <h2 class="section__title hidden-element">My Skills</h2>
+            <span class="section__subtitle hidden-element">My technical level</span>
+
+            <div class="skills__container container grid">
+                <!-- Languages Category -->
+                <div class="skills__content glass-card hidden-element">
+                    <h3 class="skills__title">Languages</h3>
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class="fa-brands fa-js skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">JavaScript</h3>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fa-solid fa-code skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">C++</h3>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fa-solid fa-code skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">C</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frontend Category -->
+                <div class="skills__content glass-card hidden-element">
+                    <h3 class="skills__title">Frontend</h3>
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class="fa-brands fa-html5 skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">HTML5 & CSS3</h3>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fa-brands fa-react skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">React.js</h3>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fa-brands fa-css3-alt skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">Tailwind CSS</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend & Databases Category -->
+                <div class="skills__content glass-card hidden-element">
+                    <h3 class="skills__title">Backend & DB</h3>
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class="fa-brands fa-node-js skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">Node.js / Express</h3>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fa-solid fa-database skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">MongoDB</h3>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fa-solid fa-database skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">MySQL</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- Tools Category -->
+                <div class="skills__content glass-card hidden-element">
+                    <h3 class="skills__title">Tools & Platforms</h3>
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class="fa-brands fa-git-alt skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">Git & GitHub</h3>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fa-solid fa-rocket skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">Postman</h3>
+                                </div>
+                            </div>
+                             <div class="skills__data">
+                                <i class="fa-solid fa-code-branch skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">VS Code</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <h2 class="section__title hidden-element">Projects</h2>
+            <span class="section__subtitle hidden-element">Most recent work</span>
+
+            <div class="projects__container container grid">
+                <!-- Project 1 -->
+                <article class="projects__card glass-card hidden-element">
+                    <div class="projects__content">
+                        <h3 class="projects__title">SmartAiBot</h3>
+                        <p class="projects__description">Built a custom ChatGPT style conversation AI application using Gemini API. Optimized prompts and API usage to improve response accuracy and performance.</p>
+                        <a href="https://amansintelligence.netlify.app/" target="_blank" class="projects__button button button--small">
+                            View Demo <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="projects__card glass-card hidden-element">
+                    <div class="projects__content">
+                        <h3 class="projects__title">Expense-Tracker</h3>
+                        <p class="projects__description">A full-stack Expense Tracker web application to record, categorize, and visualize user expenses with real-time charts and secure data management.</p>
+                        <a href="https://expense-tracker-5vz4.onrender.com/" target="_blank" class="projects__button button button--small">
+                            View Demo <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="projects__card glass-card hidden-element">
+                    <div class="projects__content">
+                        <h3 class="projects__title">Discipline-Tool</h3>
+                        <p class="projects__description">Developed a 21-day discipline tracking web application that helps users build and monitor daily habits with progress tracking and data persistence.</p>
+                        <a href="https://21-days-sigma.vercel.app" target="_blank" class="projects__button button button--small">
+                            View Demo <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section class="achievements section" id="achievements">
+             <h2 class="section__title hidden-element">Achievements</h2>
+             <span class="section__subtitle hidden-element">Milestones & Certifications</span>
+
+             <div class="achievements__container container grid">
+                <div class="achievements__data glass-card hidden-element">
+                    <h3 class="achievements__title">Smart India Hackathon - 2k25</h3>
+                    <p class="achievements__description">Built an innovative solution using web technologies and problem-solving skills. Collaborated in a team-based, time-bound competitive environment.</p>
+                </div>
+
+                <div class="achievements__data glass-card hidden-element">
+                    <h3 class="achievements__title">Participant – Code in the Dark</h3>
+                    <p class="achievements__description">Solved algorithm-based problems in a timed competitive coding environment.</p>
+                </div>
+
+                <div class="achievements__data glass-card hidden-element">
+                    <h3 class="achievements__title">Web Development Certificate</h3>
+                    <span class="achievements__subtitle">HCL Technologies</span>
+                    <p class="achievements__description">Completed a hands-on program in full-stack development including frontend and backend technologies.</p>
+                </div>
+             </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <h2 class="section__title hidden-element">Get in touch</h2>
+            <span class="section__subtitle hidden-element">Contact Me</span>
+
+            <div class="contact__container container grid">
+                <div class="contact__info glass-card hidden-element">
+                    <div class="contact__card">
+                        <i class="fa-solid fa-envelope contact__card-icon"></i>
+                        <h3 class="contact__card-title">Email</h3>
+                        <span class="contact__card-data">amank004433@gmail.com</span>
+                        <a href="mailto:amank004433@gmail.com" class="contact__button">
+                            Write me <i class="fa-solid fa-arrow-right contact__button-icon"></i>
+                        </a>
+                    </div>
+                    <div class="contact__card">
+                        <i class="fa-solid fa-phone contact__card-icon"></i>
+                        <h3 class="contact__card-title">Phone</h3>
+                        <span class="contact__card-data">+91-9760979188</span>
+                        <a href="tel:+919760979188" class="contact__button">
+                            Call me <i class="fa-solid fa-arrow-right contact__button-icon"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <h1 class="footer__title">Aman.</h1>
+            <ul class="footer__list">
+                <li><a href="#about" class="footer__link">About</a></li>
+                <li><a href="#projects" class="footer__link">Projects</a></li>
+                <li><a href="#skills" class="footer__link">Skills</a></li>
+            </ul>
+            <span class="footer__copy">&#169; Aman Kumar. All rights reserved.</span>
+        </div>
+    </footer>
+
+    <!-- Scroll Up Btn -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="fa-solid fa-arrow-up scrollup__icon"></i>
+    </a>
+
+    <!-- Main JS -->
+    <script src="script.js"></script>
+</body>
+</html>
